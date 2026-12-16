@@ -1,14 +1,14 @@
 class AgenticSsh < Formula
   desc "MCP server for detached background operations and secure SSH execution"
   homepage "https://github.com/sandbanks/agentic_ssh"
-  url "https://github.com/sandbanks/agentic_ssh/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "ab3ab7160224b824dfb434775ee7ee818d977bd29a5fc78603bc2812605df379"
+  url "https://github.com/sandbanks/agentic_ssh/archive/refs/tags/v0.6.2.tar.gz"
+  sha256 "673a27c6cda8f88828ae8ceab061c2e273338edba9c09485217f8873f28a3407"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/sandbanks/agentic_ssh/releases/download/v0.6.1"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "c0ade914eefdfc3784e016c04e7ff944fbb0f573a8abbdf747eabe44977f3927"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "72c61849049dcf05bd2d616b8caba1d1e6404e648faed6d7b402af61efedfa7a"
+    root_url "https://github.com/sandbanks/agentic_ssh/releases/download/v0.6.2"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "1fd19cc4042c5e49ec9e196ba78fb6158d55fd0ce7ac5b41114702c0cd917e3a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "518e9b08584d9eb2f796196aae5d4bbe593a68de23d40e3f9fffaf6bb9bd1ee2"
   end
 
   depends_on "rust" => :build
