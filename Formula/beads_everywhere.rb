@@ -1,8 +1,8 @@
 class BeadsEverywhere < Formula
   desc "Universal multi-repo task hub & web dashboard for Beads"
   homepage "https://github.com/sandbanks/beads-everywhere"
-  url "https://github.com/sandbanks/beads-everywhere/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "185b32f48b50e471f2f77160a0c72472ed45d7a0f265a669c4fdbb27e17652b2"
+  url "https://github.com/sandbanks/beads-everywhere/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "644aad9a5eefb8f4e65da3d86df237564dfcc4a97c99328f4911d7856799f413"
   license "MIT"
 
   bottle do
